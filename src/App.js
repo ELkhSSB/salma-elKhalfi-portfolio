@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Github, Linkedin, Mail, Phone, ChevronDown, Code, Database, Brain, Cloud, Award, Briefcase, GraduationCap } from 'lucide-react';
-
+import { Github, Linkedin, Mail, Phone, ChevronDown, Code, Database, Brain, Cloud, Award, GraduationCap } from 'lucide-react';
 const Portfolio = () => {
   const [activeSection, setActiveSection] = useState('home');
   const [isScrolled, setIsScrolled] = useState(false);
